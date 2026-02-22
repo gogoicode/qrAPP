@@ -17,7 +17,14 @@ else:
     base_path = os.path.dirname(os.path.abspath(__file__))
 
 icon_path = os.path.join(base_path, "QRapp_icon.ico")
-window.iconbitmap(icon_path)
+
+try:
+    # Use iconphoto instead of iconbitmap
+    img_icon = ImageTk.PhotoImage(Image.open(icon_path))
+    window.iconphoto(False, img_icon)
+except Exception as e:
+    print(f"Icon not found, using default: {e}")
+
 window.title("QR App")
 window.geometry("400x450")
 

@@ -1,4 +1,4 @@
-('C:\\Users\\aayan\\OneDrive\\Desktop\\FreeWill\\QRapp\\build\\QR_app\\PYZ-00.pyz',
+('C:\\Users\\aayan\\OneDrive\\Desktop\\FreeWill\\QRapp\\qrAPP\\build\\QR_app\\PYZ-00.pyz',
  [('PIL',
    'C:\\Users\\aayan\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\PIL\\__init__.py',
    'PYMODULE'),
