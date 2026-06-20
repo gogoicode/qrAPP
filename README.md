@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Premium QR Code Generator
 
 A lightweight, modern, and beautiful desktop application written in Python using Tkinter to convert web links (URLs) into high-quality QR codes. 
@@ -83,3 +84,18 @@ People can download and use your app directly:
 
 > [!NOTE]
 > Since the executable is compiled on Windows, it is a Windows executable (`.exe`) designed to run on Windows PCs. To target other platforms like macOS or Linux, they can run the Python script natively or run the PyInstaller command on those respective operating systems to compile a platform-native executable.
+=======
+# qrAPP
+Made a desktop application using Python to convert links into QR Code, used tkinter for the GUI.
+
+Quick Start
+To run the application without setting up a Python environment:
+
+Navigate to the dist/ folder in this repository.
+
+Download the qrAPP.exe file.
+
+Launch the executable.
+
+Note: If Windows Defender displays a "SmartScreen" warning, click More info and then Run anyway.
+>>>>>>> 6e122240b60e5a33c2c51d2d375d982d9531c634
