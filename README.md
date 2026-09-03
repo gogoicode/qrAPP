@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-# Premium QR Code Generator
+# QR Code Generator
 
 A lightweight, modern, and beautiful desktop application written in Python using Tkinter to convert web links (URLs) into high-quality QR codes. 
 
