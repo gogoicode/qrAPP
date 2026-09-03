@@ -97,4 +97,3 @@ Download the qrAPP.exe file.
 Launch the executable.
 
 Note: If Windows Defender displays a "SmartScreen" warning, click More info and then Run anyway.
->>>>>>> 6e122240b60e5a33c2c51d2d375d982d9531c634
